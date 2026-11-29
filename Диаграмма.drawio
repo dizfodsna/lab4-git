@@ -1,0 +1,108 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.6 Chrome/144.0.7559.236 Electron/40.8.4 Safari/537.36" version="29.6.6">
+  <diagram name="Page-1" id="Hul1o_-DAqwyOeQz1k7y">
+    <mxGraphModel dx="1097" dy="703" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="1654" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="l7rXK58v4pHsIpHmAf_C-1" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;align=center;fontSize=14;fillColor=#f5f5f5;strokeColor=#000000;fontColor=#000000;" value="Main" vertex="1">
+          <mxGeometry height="60" width="200" x="11" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="l7rXK58v4pHsIpHmAf_C-2" parent="l7rXK58v4pHsIpHmAf_C-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;fontColor=#000000;" value="+ main(args: String[]): void" vertex="1">
+          <mxGeometry height="30" width="200" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="l7rXK58v4pHsIpHmAf_C-3" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;align=center;fontSize=14;fillColor=#dae8fc;strokeColor=#000000;fontColor=#000000;" value="Pizza" vertex="1">
+          <mxGeometry height="260" width="280" x="400" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="l7rXK58v4pHsIpHmAf_C-4" parent="l7rXK58v4pHsIpHmAf_C-3" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontStyle=2;fontColor=#000000;" value="{abstract}" vertex="1">
+          <mxGeometry height="20" width="280" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="l7rXK58v4pHsIpHmAf_C-5" parent="l7rXK58v4pHsIpHmAf_C-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontColor=#000000;" value="- price: double&#xa;- weight: double&#xa;- diameter: double&#xa;- calories: int&#xa;- ingredients: List&lt;Ingredient&gt;" vertex="1">
+          <mxGeometry height="90" width="280" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="l7rXK58v4pHsIpHmAf_C-6" parent="l7rXK58v4pHsIpHmAf_C-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontColor=#000000;" value="+ Pizza(price, weight, diameter, calories)&#xa;+ addIngredient(ingredient: Ingredient): void&#xa;+ getPrice(): double&#xa;+ getWeight(): double&#xa;+ getDiameter(): double&#xa;+ getCalories(): int&#xa;+ getDescription(): String {abstract}" vertex="1">
+          <mxGeometry height="120" width="280" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="l7rXK58v4pHsIpHmAf_C-7" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;align=center;fontSize=14;fillColor=#d5e8d4;strokeColor=#000000;fontColor=#000000;" value="Ingredient" vertex="1">
+          <mxGeometry height="100" width="200" x="11" y="448" as="geometry" />
+        </mxCell>
+        <mxCell id="l7rXK58v4pHsIpHmAf_C-8" parent="l7rXK58v4pHsIpHmAf_C-7" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontColor=#000000;" value="- name: String" vertex="1">
+          <mxGeometry height="20" width="200" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="l7rXK58v4pHsIpHmAf_C-9" parent="l7rXK58v4pHsIpHmAf_C-7" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontColor=#000000;" value="+ Ingredient(name: String)&#xa;+ getName(): String" vertex="1">
+          <mxGeometry height="50" width="200" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="l7rXK58v4pHsIpHmAf_C-10" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;align=center;fontSize=14;fillColor=#fff2cc;strokeColor=#000000;fontColor=#000000;" value="PepperoniPizza" vertex="1">
+          <mxGeometry height="100" width="280" x="220" y="522" as="geometry" />
+        </mxCell>
+        <mxCell id="l7rXK58v4pHsIpHmAf_C-11" parent="l7rXK58v4pHsIpHmAf_C-10" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontColor=#000000;" value="+ PepperoniPizza(price, weight, diameter, calories)&#xa;+ getDescription(): String" vertex="1">
+          <mxGeometry height="70" width="280" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="l7rXK58v4pHsIpHmAf_C-12" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;align=center;fontSize=14;fillColor=#fff2cc;strokeColor=#000000;fontColor=#000000;" value="CheesePizza" vertex="1">
+          <mxGeometry height="100" width="280" x="580" y="531" as="geometry" />
+        </mxCell>
+        <mxCell id="l7rXK58v4pHsIpHmAf_C-13" parent="l7rXK58v4pHsIpHmAf_C-12" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontColor=#000000;" value="+ CheesePizza(price, weight, diameter, calories)&#xa;+ getDescription(): String" vertex="1">
+          <mxGeometry height="70" width="280" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="l7rXK58v4pHsIpHmAf_C-14" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;align=center;fontSize=14;fillColor=#fff2cc;strokeColor=#000000;fontColor=#000000;" value="MeatPizza" vertex="1">
+          <mxGeometry height="100" width="280" x="400" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="l7rXK58v4pHsIpHmAf_C-15" parent="l7rXK58v4pHsIpHmAf_C-14" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontColor=#000000;" value="+ MeatPizza(price, weight, diameter, calories)&#xa;+ getDescription(): String" vertex="1">
+          <mxGeometry height="70" width="280" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="l7rXK58v4pHsIpHmAf_C-16" edge="1" parent="1" source="l7rXK58v4pHsIpHmAf_C-1" style="endArrow=open;endSize=12;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;dashed=1;strokeColor=#000000;fontColor=#000000;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="l7rXK58v4pHsIpHmAf_C-3" value="создает">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="211" y="210" />
+            </Array>
+            <mxPoint x="340" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l7rXK58v4pHsIpHmAf_C-17" edge="1" parent="1" source="l7rXK58v4pHsIpHmAf_C-1" style="endArrow=open;endSize=12;rounded=0;edgeStyle=orthogonalEdgeStyle;dashed=1;strokeColor=#000000;fontColor=#000000;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;html=1;convertToSvg=0;" target="l7rXK58v4pHsIpHmAf_C-7" value="создает">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="112" y="350" />
+              <mxPoint x="112" y="447" />
+              <mxPoint x="111" y="447" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l7rXK58v4pHsIpHmAf_C-18" edge="1" parent="1" source="l7rXK58v4pHsIpHmAf_C-10" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;strokeColor=#000000;fontColor=#000000;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="l7rXK58v4pHsIpHmAf_C-3" value="наследование">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="450" />
+              <mxPoint x="360" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l7rXK58v4pHsIpHmAf_C-19" edge="1" parent="1" source="l7rXK58v4pHsIpHmAf_C-12" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;strokeColor=#000000;fontColor=#000000;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="l7rXK58v4pHsIpHmAf_C-3" value="наследование">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="720" y="450" />
+              <mxPoint x="720" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l7rXK58v4pHsIpHmAf_C-20" edge="1" parent="1" source="l7rXK58v4pHsIpHmAf_C-14" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;strokeColor=#000000;fontColor=#000000;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="l7rXK58v4pHsIpHmAf_C-3" value="наследование">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="540" y="600" />
+              <mxPoint x="540" y="380" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l7rXK58v4pHsIpHmAf_C-21" edge="1" parent="1" style="startArrow=diamondThin;startFill=1;startSize=16;endArrow=none;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;strokeColor=#000000;fontColor=#000000;entryX=1;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="l7rXK58v4pHsIpHmAf_C-7" value="композиция">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="249" />
+              <mxPoint x="300" y="249" />
+              <mxPoint x="300" y="500" />
+              <mxPoint x="211" y="500" />
+            </Array>
+            <mxPoint x="401" y="250" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
